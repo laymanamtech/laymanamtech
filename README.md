@@ -24,7 +24,7 @@ Motivated IT professional and MyComputerCareer student with hands-on experience 
 
 ## Skills Learned
 
-*Select skills in the builder to display them here.*
+Windows 10/11 | Networking | Microsoft 365 | PowerShell | Linux | GitHub
 
 ---
 
