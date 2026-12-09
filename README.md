@@ -1,4 +1,4 @@
-<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22laymanamtech%22%2C%22name%22%3A%22Adam%20Layman%22%2C%22email%22%3A%22laymanam.tech%40gmail.com%22%2C%22linkedin%22%3A%22www.linkedin.com%2Fin%2Fadam-layman-16959724b%22%2C%22resume%22%3A%22https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1X2FbiuEy36R6C0CMi4Ffp9v_9tM5VL1g%2Fedit%3Frtpof%3Dtrue%22%2C%22bio%22%3A%22Motivated%20IT%20professional%20and%20MyComputerCareer%20student%20with%20hands-on%20experience%20in%20technology%2C%20networking%2C%20and%20troubleshooting.%20Passionate%20about%20cybersecurity%2C%20artificial%20intelligence%2C%20and%20cloud%20computing.%20A%20fast%20learner%20with%20strong%20problem-solving%20skills%20and%20a%20drive%20to%20continuously%20grow%2C%20develop%20new%20technical%20abilities%2C%20and%20build%20solutions%20that%20make%20a%20difference.%22%2C%22themeIdx%22%3A0%2C%22skills%22%3A%5B%5D%2C%22headlines%22%3A%5B%22IT%20Professional%22%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%7B%22name%22%3A%22Pathways%20Commitment%22%2C%22issuer%22%3A%22MyComputerCareer%22%2C%22link%22%3A%22https%3A%2F%2Fbadges.parchment.com%2Fpublic%2Fassertions%2FSj_DBy3VSVSNmr1Ls_pnyg%3Fidentity__email%3Dadammichaellayman%40gmail.com%26action%3Ddownload%22%2C%22badge%22%3A%22%22%7D%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
+<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22laymanamtech%22%2C%22name%22%3A%22Adam%20Layman%22%2C%22email%22%3A%22laymanam.tech%40gmail.com%22%2C%22linkedin%22%3A%22www.linkedin.com%2Fin%2Fadam-layman-16959724b%22%2C%22resume%22%3A%22https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1X2FbiuEy36R6C0CMi4Ffp9v_9tM5VL1g%2Fedit%3Frtpof%3Dtrue%22%2C%22bio%22%3A%22Motivated%20IT%20professional%20and%20MyComputerCareer%20student%20with%20hands-on%20experience%20in%20technology%2C%20networking%2C%20and%20troubleshooting.%20Passionate%20about%20cybersecurity%2C%20artificial%20intelligence%2C%20and%20cloud%20computing.%20A%20fast%20learner%20with%20strong%20problem-solving%20skills%20and%20a%20drive%20to%20continuously%20grow%2C%20develop%20new%20technical%20abilities%2C%20and%20build%20solutions%20that%20make%20a%20difference.%22%2C%22themeIdx%22%3A0%2C%22skills%22%3A%5B%5D%2C%22headlines%22%3A%5B%22IT%20Professional%22%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%7B%22name%22%3A%22Pathways%20Commitment%22%2C%22issuer%22%3A%22MyComputerCareer%22%2C%22link%22%3A%22https%3A%2F%2Fmycomputercareer.badges.parchment.com%2Fpublic%2Fassertions%2FmkGyNid8R8KEnl57QXKRGw%3Fidentity__email%3Dlaymanam.tech%40gmail.com%22%2C%22badge%22%3A%22%22%7D%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
 
 <div align="center">
 
@@ -24,7 +24,7 @@ Motivated IT professional and MyComputerCareer student with hands-on experience 
 
 ## Skills Learned
 
-Windows 10/11 | Networking | Microsoft 365 | PowerShell | Linux | GitHub
+*Select skills in the builder to display them here.*
 
 ---
 
@@ -32,7 +32,7 @@ Windows 10/11 | Networking | Microsoft 365 | PowerShell | Linux | GitHub
 
 | Certification | Issuer | Verify | Badge |
 |---|---|---|---|
-| Pathways Commitment | MyComputerCareer | [Verify](https://badges.parchment.com/public/assertions/Sj_DBy3VSVSNmr1Ls_pnyg?identity__email=adammichaellayman@gmail.com&action=download) | — |
+| Pathways Commitment | MyComputerCareer | [Verify](https://mycomputercareer.badges.parchment.com/public/assertions/mkGyNid8R8KEnl57QXKRGw?identity__email=laymanam.tech@gmail.com) | — |
 
 ---
 
